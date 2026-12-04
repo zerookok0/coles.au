@@ -75,18 +75,13 @@ export default function Product() {
   const description = descriptionFor(product);
   const nutrition = nutritionFor(product);
 
-  // Real Coles catalogues expose one hero photo per SKU; where a product has
-  // several shots (or a supplied override image) each becomes its own view,
-  // otherwise the single photo is shown at three magnifications.
+  // Product galleries show every shot we have (front, back label, serving
+  // suggestion, ...). Only single-image SKUs fall back to the three
+  // magnifications of that one photo.
   const views = useMemo(() => {
     const srcs = (product.images && product.images.length ? product.images : [product.image]).filter(Boolean);
-    if (srcs.length >= 3) return srcs.slice(0, 3).map((src) => ({ src, mode: 'front', label: 'Product photo' }));
-    if (srcs.length === 2) {
-      return [
-        { src: srcs[0], mode: 'front', label: 'Front of pack' },
-        { src: srcs[1], mode: 'front', label: 'Additional photo' },
-        { src: srcs[0], mode: 'zoom', label: 'Detail' }
-      ];
+    if (srcs.length >= 2) {
+      return srcs.slice(0, 8).map((src, i) => ({ src, mode: 'front', label: i === 0 ? 'Front of pack' : `Photo ${i + 1}` }));
     }
     return [
       { src: srcs[0], mode: 'front', label: 'Front of pack' },

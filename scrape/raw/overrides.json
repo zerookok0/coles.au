@@ -113,11 +113,15 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/084993-20pack-beef-veg-meatballs.jpg",
+      "images": [
+        "/img/products/084993-20pack-beef-veg-meatballs.jpg"
+      ],
       "dept": "Meat & Seafood",
       "cat": "Beef & Veal",
       "description": [
         "20 Pack Beef & Vegetable Meatballs.",
-        "Found in beef & veal, meat.",
+        "Dietary: Gluten Free,Low Sugar.",
+        "Health Star Rating: 3.5 out of 5.",
         "Made in Australia from at least 91% Australian ingredients.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -168,11 +172,15 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/157054-4pack-salmon-portions.jpg",
+      "images": [
+        "/img/products/157054-4pack-salmon-portions.jpg"
+      ],
       "dept": "Meat & Seafood",
       "cat": "Seafood",
       "description": [
         "4 Pack Salmon Portions Skin On.",
-        "Found in chilled pizza & bread, chilled.",
+        "Dietary: High Protein,Low Salt,Low Sugar,Source of Protein.",
+        "Health Star Rating: 4 out of 5.",
         "Tasmanian grown salmon, packed in Australia.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -223,11 +231,16 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/331963-jalna-yoghurt.jpg",
+      "images": [
+        "/img/products/331963-jalna-yoghurt.jpg",
+        "/img/products/331963-2.jpg",
+        "/img/products/331963-3.jpg"
+      ],
       "dept": "Dairy & Eggs",
       "cat": "Yoghurt",
       "description": [
         "Jalna Pot Set Greek Style Natural Yoghurt.",
-        "Found in gum & mints, confectionery.",
+        "Dietary: Gluten Free,Low Salt,Low Sugar,Vegetarian.",
         "Made in Australia.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -278,11 +291,15 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/381344-dorsogna-sticks.jpg",
+      "images": [
+        "/img/products/381344-dorsogna-sticks.jpg"
+      ],
       "dept": "Deli & Chilled",
       "cat": "Deli Meats",
       "description": [
         "D'Orsogna Tasty Sticks Mild From The Deli.",
-        "Found in deli & packaged sausage, serviced deli.",
+        "Dietary: Low Sugar,Source of Protein.",
+        "Health Star Rating: 1 out of 5.",
         "Made in Australia.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -333,11 +350,17 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/544761-primo-ham.jpg",
+      "images": [
+        "/img/products/544761-primo-ham.jpg",
+        "/img/products/544761-2.jpg",
+        "/img/products/544761-3.jpg"
+      ],
       "dept": "Deli & Chilled",
       "cat": "Deli Meats",
       "description": [
         "Primo Champagne Leg Ham Sliced.",
-        "Found in continental & cured meat, serviced deli.",
+        "Dietary: Gluten Free,Low Fat,Low Sugar,Source of Protein.",
+        "Health Star Rating: 3.5 out of 5.",
         "Made in Australia.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -388,11 +411,17 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/771258-rokeby-smoothie.jpg",
+      "images": [
+        "/img/products/771258-rokeby-smoothie.jpg",
+        "/img/products/771258-2.jpg",
+        "/img/products/771258-3.jpg",
+        "/img/products/771258-4.jpg"
+      ],
       "dept": "Drinks",
       "cat": "Cold Drinks",
       "description": [
         "Rokeby Protein Smoothie Dutch Chocolate.",
-        "Found in carpet & floor cleaner, household cleaning.",
+        "Dietary: Gluten Free,High Protein,Low Fat,Low Salt,Source of Protein,Vegetarian.",
         "Available for same-day delivery or free Click & Collect."
       ],
       "ingredients": "Allergens: Egg Free,Fish Free,Gluten Free,Soy Free,Wheat Free. Dietary: Gluten Free,High Protein,Low Fat,Low Salt,Source of Protein,Vegetarian. Always check the pack label before use, as ingredients and allergen statements can change.",
@@ -442,11 +471,15 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/901649-10pack-beef-sausages.jpg",
+      "images": [
+        "/img/products/901649-10pack-beef-sausages.jpg"
+      ],
       "dept": "Meat & Seafood",
       "cat": "BBQ Sausages & Burgers",
       "description": [
         "10 Pack Beef Sausages.",
-        "Found in sausages, burgers & rissoles, meat.",
+        "Dietary: Gluten Free,Low Sugar,Source of Protein.",
+        "Health Star Rating: 1.5 out of 5.",
         "Made in Australia from at least 91% Australian ingredients.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -497,11 +530,15 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/907241-12pack-honey-soy-kebabs.jpg",
+      "images": [
+        "/img/products/907241-12pack-honey-soy-kebabs.jpg"
+      ],
       "dept": "Meat & Seafood",
       "cat": "BBQ Sausages & Burgers",
       "description": [
         "12 Pack Honey Soy Chicken Kebabs.",
-        "Found in plain & sweet biscuits, biscuits & snacks.",
+        "Dietary: High Protein,Low Sugar,Source of Protein.",
+        "Health Star Rating: 4 out of 5.",
         "Made in Australia from at least 95% Australian ingredients.",
         "Available for same-day delivery or free Click & Collect."
       ],
@@ -552,11 +589,17 @@
       "badge": "Super Special",
       "superSpecial": true,
       "image": "/img/products/6070026-prawns.jpg",
+      "images": [
+        "/img/products/6070026-prawns.jpg",
+        "/img/products/6070026-2.jpg",
+        "/img/products/6070026-3.jpg"
+      ],
       "dept": "Meat & Seafood",
       "cat": "Seafood",
       "description": [
         "Just Caught Raw Prawns Tail Off Medium.",
-        "Found in icing, frosting & cooking chocolate, baking.",
+        "Dietary: Gluten Free,High Protein,Low Fat,Low Sugar,Source of Protein.",
+        "Health Star Rating: 3.5 out of 5.",
         "Available for same-day delivery or free Click & Collect."
       ],
       "ingredients": "Allergens: Dairy Free,Egg Free,Fish Free,Gluten Free,Lactose Free,Soy Free,Wheat Free. Dietary: Gluten Free,High Protein,Low Fat,Low Sugar,Source of Protein. Health Star Rating: 3.5 out of 5. Always check the pack label before use, as ingredients and allergen statements can change.",

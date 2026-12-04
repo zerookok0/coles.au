@@ -53,6 +53,29 @@ const ART = {
   '331963': '331963-jalna-yoghurt.jpg'
 };
 
+/**
+ * Every gallery image we ship, in order (front shot first).
+ *
+ * Woolworths exposes 22 shots across these nine products and all 22 were
+ * downloaded. Four are unusable and are deliberately left out:
+ *   901649_2 / 907241_2 / 157054_2  back labels printed "Packed for Woolworths",
+ *                                   "1 Woolworths Way" and the competitor URL
+ *   544761_1                        byte-identical duplicate of 544761.jpg
+ * The remaining 18 carry no competitor branding (verified by eye, one by one),
+ * so they all go into the product gallery.
+ */
+const GALLERY = {
+  544761: ['544761.jpg', '544761_2.jpg', '544761_7.jpg'],
+  381344: ['381344.jpg'],
+  '901649': ['901649.jpg'],
+  '84993': ['084993.jpg'],
+  '6070026': ['6070026.jpg', '6070026_1.jpg', '6070026_2.jpg'],
+  '907241': ['907241.jpg'],
+  '157054': ['157054.jpg'],
+  '771258': ['771258.jpg', '771258_2.jpg', '771258_3.jpg', '771258_4.jpg'],
+  '331963': ['331963.jpg', '331963_3.jpg', '331963_4.jpg']
+};
+
 // source image in woolies-img/ for the third-party shots (already clean)
 const CLEAN_SOURCE = {
   544761: '544761.jpg',
@@ -115,10 +138,12 @@ function detailSections(p, code) {
   const desc = strip(p.description) || strip(p.name);
   if (desc) lines.push(desc + '.');
   if (p.smallDescription && strip(p.smallDescription) !== desc) lines.push(strip(p.smallDescription) + '.');
+  // deliberately no source-category line: that taxonomy is theirs, is sometimes
+  // wrong (they file the protein smoothie under "carpet & floor cleaner"), and
+  // our own breadcrumb already shows the correct shelf.
 
-  const cat = p.category || {};
-  if (cat.Aisle) lines.push(`Found in ${strip(cat.Aisle)}${cat.Department ? `, ${strip(cat.Department)}` : ''}.`);
-
+  if (p.dietary) lines.push(`Dietary: ${strip(p.dietary)}.`);
+  if (p.healthStar) lines.push(`Health Star Rating: ${p.healthStar} out of 5.`);
   if (ORIGIN[code]) lines.push(ORIGIN[code] + '.');
   lines.push('Available for same-day delivery or free Click & Collect.');
   return lines;
@@ -145,12 +170,24 @@ for (const code of Object.keys(PLACEMENT)) {
   }
 
   const art = ART[code];
-  const cleanSrc = CLEAN_SOURCE[code];
-  if (cleanSrc) {
-    const from = path.join(IMG_SRC, cleanSrc);
-    const to = path.join(IMG_DST, art);
-    if (fs.existsSync(from)) fs.copyFileSync(from, to);
+  const houseBrand = !!RENAME[code];
+
+  // assemble the gallery: patched front shot for house brands, otherwise every
+  // clean shot the source exposes (front first, extras labelled -2, -3, ...)
+  const gallery = [];
+  if (houseBrand) {
+    gallery.push(`/img/products/${art}`);
+  } else {
+    const files = GALLERY[code] || [];
+    files.forEach((file, i) => {
+      const from = path.join(IMG_SRC, file);
+      if (!fs.existsSync(from)) return;
+      const outName = i === 0 ? art : `${code}-${i + 1}.jpg`;
+      fs.copyFileSync(from, path.join(IMG_DST, outName));
+      gallery.push(`/img/products/${outName}`);
+    });
   }
+  const image = gallery[0] || `/img/products/${art}`;
 
   const rename = RENAME[code];
   const brand = rename ? rename.brand : p.brand;
@@ -173,7 +210,8 @@ for (const code of Object.keys(PLACEMENT)) {
     unit: UNIT[code],
     badge: 'Super Special',
     superSpecial: true,
-    image: `/img/products/${art}`,
+    image,
+    images: gallery.length ? gallery : [image],
     dept,
     cat,
     description: detailSections(p, code),
