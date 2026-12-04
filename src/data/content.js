@@ -119,6 +119,11 @@ export function ratingBreakdown(product) {
 }
 
 export function descriptionFor(product) {
+  // products that ship real label copy (see scrape/raw/overrides.json) use it
+  if (Array.isArray(product.description) && product.description.length) return product.description;
+  if (typeof product.description === 'string' && product.description.trim()) {
+    return product.description.split(/\n+/).map((s) => s.trim()).filter(Boolean);
+  }
   const cat = getCategory(product.cat);
   const dept = getDepartment(product.dept);
   const catName = cat ? cat.name : 'Groceries';
@@ -140,10 +145,13 @@ const INGREDIENTS_BY_ART = {
 };
 
 export function ingredientsFor(product) {
+  if (product.ingredients) return product.ingredients;
   return INGREDIENTS_BY_ART[product.art] || INGREDIENTS_BY_ART.pack;
 }
 
 export function nutritionFor(product) {
+  // real per-100g label data wins over the generated table
+  if (Array.isArray(product.nutrition) && product.nutrition.length) return product.nutrition;
   const seed = hash(product.id + 'nutrition');
   const rand = rng(seed);
   const round = (min, max) => (min + rand() * (max - min)).toFixed(1);

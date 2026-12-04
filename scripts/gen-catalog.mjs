@@ -266,6 +266,9 @@ if (fs.existsSync(OVERRIDES)) {
         catNames.set(catId, o.cat);
       }
       if (o.superSpecial) superSpecialIds.push(existing.id);
+      if (o.description) existing.description = o.description;
+      if (o.ingredients) existing.ingredients = o.ingredients;
+      if (Array.isArray(o.nutrition) && o.nutrition.length) existing.nutrition = o.nutrition;
       patched += 1;
       continue;
     }
@@ -291,7 +294,10 @@ if (fs.existsSync(OVERRIDES)) {
       art: ['fruit-veg', 'meat-seafood', 'deli-chilled', 'bakery'].includes(deptId) ? 'fresh' : 'pack',
       organic: /organic/i.test(o.name || ''),
       image,
-      images: Array.isArray(o.images) && o.images.length ? o.images : [image]
+      images: Array.isArray(o.images) && o.images.length ? o.images : [image],
+      description: o.description || null,
+      ingredients: o.ingredients || null,
+      nutrition: Array.isArray(o.nutrition) && o.nutrition.length ? o.nutrition : null
     };
     if (catId) catNames.set(catId, o.cat);
     products.push(p);

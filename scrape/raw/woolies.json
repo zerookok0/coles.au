@@ -1,0 +1,1093 @@
+[
+ {
+  "stockcode": "544761",
+  "name": "Primo Champagne Leg Ham Sliced",
+  "displayName": "Primo Champagne Leg Ham Sliced 100g",
+  "brand": "Primo",
+  "packageSize": "100g",
+  "cupString": "$39.50 / 1KG",
+  "price": 3.95,
+  "wasPrice": 3.95,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "primo-champagne-leg-ham-sliced",
+  "barcode": "19311594016963",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Primo Champagne Leg Ham Sliced",
+  "smallDescription": "Primo Champagne Leg Ham Sliced",
+  "category": {
+   "Department": "serviced deli",
+   "Aisle": "continental & cured meat",
+   "VisualShoppingAisleId": 1,
+   "DisplayOrder": 14,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_3151F6F\",\"Description\":\"Deli\"},{\"Id\":\"1_9E92C35\",\"Description\":\"Lunch Box\"}]",
+  "subCategories": "[\"Packaged Deli Meats\",\"Sliced & Shaved Meat\"]",
+  "dietary": "Gluten Free,Low Fat,Low Sugar,Source of Protein",
+  "allergy": "Egg Free,Fish Free,Gluten Free,Wheat Free",
+  "healthStar": "3.5",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/544761.jpg",
+    "file": "544761.jpg",
+    "bytes": 114936
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/544761_1.jpg",
+    "file": "544761_1.jpg",
+    "bytes": 114936
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/544761_2.jpg",
+    "file": "544761_2.jpg",
+    "bytes": 141674
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/544761_7.jpg",
+    "file": "544761_7.jpg",
+    "bytes": 99505
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "214.0kJ",
+    "per100": "429.0kJ",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "7.8g",
+    "per100": "15.6g",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "1.4g",
+    "per100": "2.8g",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "< 0.5g",
+    "per100": "1.0g",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "< 1.8g",
+    "per100": "3.5g",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "< 0.5g",
+    "per100": "< 1.0g",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "424.0mg",
+    "per100": "849.0mg",
+    "servingSize": "50.0 G",
+    "servingsPerPack": "2.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/544761/primo-champagne-leg-ham-sliced"
+ },
+ {
+  "stockcode": "381344",
+  "name": "D'Orsogna Tasty Sticks Mild From The Deli",
+  "displayName": "D'Orsogna Tasty Sticks Mild From The Deli per 100g",
+  "brand": "D'Orsogna",
+  "packageSize": "per 100g",
+  "cupString": "$32.00 / 1KG",
+  "price": 32,
+  "wasPrice": 32,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "KG",
+  "urlFriendlyName": "d-orsogna-tasty-sticks-mild-from-the-deli",
+  "barcode": "19300767094471",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "D'Orsogna Tasty Sticks Mild From The Deli",
+  "smallDescription": "D'Orsogna Tasty Sticks Mild From The Deli",
+  "category": {
+   "Department": "serviced deli",
+   "Aisle": "deli & packaged sausage",
+   "VisualShoppingAisleId": 1,
+   "DisplayOrder": 16,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_3151F6F\",\"Description\":\"Deli\"},{\"Id\":\"1_DEF0CCD\",\"Description\":\"Christmas\"}]",
+  "subCategories": "[\"Platters & Grazing\",\"Deli Entertaining Meats\"]",
+  "dietary": "Low Sugar,Source of Protein",
+  "allergy": "",
+  "healthStar": "1",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/381344.jpg",
+    "file": "381344.jpg",
+    "bytes": 83955
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "335.0kJ",
+    "per100": "1340.0kJ",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "5.4g",
+    "per100": "21.6g",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "5.9g",
+    "per100": "23.7g",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "2.4g",
+    "per100": "9.8g",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "1.4g",
+    "per100": "5.7g",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "1.0g",
+    "per100": "3.8g",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "345.0mg",
+    "per100": "1380.0mg",
+    "servingSize": "25.0 G",
+    "servingsPerPack": "40.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/381344/d-orsogna-tasty-sticks-mild-from-the-deli"
+ },
+ {
+  "stockcode": "901649",
+  "name": "Woolworths 10 Pack Beef Sausages",
+  "displayName": "Woolworths 10 Pack Beef Sausages 550g",
+  "brand": "Woolworths",
+  "packageSize": "550g",
+  "cupString": "$11.82 / 1KG",
+  "price": 6.5,
+  "wasPrice": 6.5,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "woolworths-10-pack-beef-sausages",
+  "barcode": "19339687384454",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Woolworths 10 Pack Beef Sausages",
+  "smallDescription": "Woolworths 10 Pack Beef Sausages",
+  "category": {
+   "Department": "meat",
+   "Aisle": "sausages, burgers & rissoles",
+   "VisualShoppingAisleId": 1,
+   "DisplayOrder": 2,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_D5A2236\",\"Description\":\"Poultry, Meat & Seafood\"},{\"Id\":\"1_8AD6702\",\"Description\":\"Dinner\"}]",
+  "subCategories": "[\"Burgers & Sausages\",\"Sausages & Kebabs\",\"Sausages\"]",
+  "dietary": "Gluten Free,Low Sugar,Source of Protein",
+  "allergy": "Dairy Free,Egg Free,Fish Free,Gluten Free,Lactose Free,No Artificial Colours or Flavours,Soy Free,Wheat Free",
+  "healthStar": "1.5",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/901649.jpg",
+    "file": "901649.jpg",
+    "bytes": 139699
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/901649_2.jpg",
+    "file": "901649_2.jpg",
+    "bytes": 262762
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "583.0kJ",
+    "per100": "1060.0kJ",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "8.4g",
+    "per100": "15.3g",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "10.9g",
+    "per100": "19.9g",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "4.6g",
+    "per100": "8.3g",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "2.2g",
+    "per100": "4.0g",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "< 0.6g",
+    "per100": "1.0g",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "280.0mg",
+    "per100": "509.0mg",
+    "servingSize": "55.0 G",
+    "servingsPerPack": "10.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/901649/woolworths-10-pack-beef-sausages"
+ },
+ {
+  "stockcode": "84993",
+  "name": "Woolworths 20 Pack Beef & Vegetable Meatballs",
+  "displayName": "Woolworths 20 Pack Beef & Vegetable Meatballs 400g",
+  "brand": "Woolworths",
+  "packageSize": "400g",
+  "cupString": "$20.00 / 1KG",
+  "price": 8,
+  "wasPrice": 8,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "woolworths-20-pack-beef-vegetable-meatballs",
+  "barcode": "19339687162878",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Woolworths 20 Pack Beef & Vegetable Meatballs",
+  "smallDescription": "Woolworths 20 Pack Beef & Vegetable Meatballs",
+  "category": {
+   "Department": "meat",
+   "Aisle": "beef & veal",
+   "VisualShoppingAisleId": 1,
+   "DisplayOrder": 0,
+   "OverrideName": "beef & veal",
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_8AD6702\",\"Description\":\"Dinner\"}]",
+  "subCategories": "[\"Burgers, Rissoles & Meatballs\"]",
+  "dietary": "Gluten Free,Low Sugar",
+  "allergy": "Dairy Free,Egg Free,Fish Free,Gluten Free,Lactose Free,No Artificial Colours or Flavours,Soy Free,Wheat Free",
+  "healthStar": "3.5",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/084993.jpg",
+    "file": "084993.jpg",
+    "bytes": 159444
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "-",
+    "per100": "848.0kJ",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "-",
+    "per100": "17.0g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "-",
+    "per100": "13.0g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "-",
+    "per100": "5.4g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "-",
+    "per100": "3.8g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "-",
+    "per100": "1.0g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "1.7g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "-",
+    "per100": "449.0mg",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "4.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/84993/woolworths-20-pack-beef-vegetable-meatballs"
+ },
+ {
+  "stockcode": "6070026",
+  "name": "Just Caught Raw Prawns Tail Off Medium",
+  "displayName": "Just Caught Raw Prawns Tail Off Medium 500g",
+  "brand": "Just Caught",
+  "packageSize": "500g",
+  "cupString": "$24.00 / 1KG",
+  "price": 12,
+  "wasPrice": 24,
+  "isOnSpecial": true,
+  "isHalfPrice": true,
+  "unit": "Each",
+  "urlFriendlyName": "just-caught-raw-prawns-tail-off-medium",
+  "barcode": "29315822024680",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Just Caught Raw Prawns Tail Off Medium",
+  "smallDescription": "Just Caught Raw Prawns Tail Off Medium",
+  "category": {
+   "Department": "baking",
+   "Aisle": "icing, frosting & cooking chocolate",
+   "VisualShoppingAisleId": 4,
+   "DisplayOrder": 19,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_D5A2236\",\"Description\":\"Poultry, Meat & Seafood\"},{\"Id\":\"1_DEF0CCD\",\"Description\":\"Christmas\"},{\"Id\":\"1_ACA2FC2\",\"Description\":\"Freezer\"}]",
+  "subCategories": "[\"Frozen Prepacked Seafood\",\"Seafood\",\"Frozen Seafood\",\"Prawns\"]",
+  "dietary": "Gluten Free,High Protein,Low Fat,Low Sugar,Source of Protein",
+  "allergy": "Dairy Free,Egg Free,Fish Free,Gluten Free,Lactose Free,Soy Free,Wheat Free",
+  "healthStar": "3.5",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/6070026.jpg",
+    "file": "6070026.jpg",
+    "bytes": 139335
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/6070026_1.jpg",
+    "file": "6070026_1.jpg",
+    "bytes": 161049
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/6070026_2.jpg",
+    "file": "6070026_2.jpg",
+    "bytes": 212384
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "251.0kJ",
+    "per100": "251.0kJ",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "13.9g",
+    "per100": "13.9g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "< 0.1g",
+    "per100": "< 0.1g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "< 0.1g",
+    "per100": "< 0.1g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "< 0.1g",
+    "per100": "< 0.1g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "< 0.1g",
+    "per100": "< 0.1g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "640.0mg",
+    "per100": "640.0mg",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "5.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/6070026/just-caught-raw-prawns-tail-off-medium"
+ },
+ {
+  "stockcode": "907241",
+  "name": "Woolworths 12 Pack Honey Soy Chicken Kebabs",
+  "displayName": "Woolworths 12 Pack Honey Soy Chicken Kebabs 750g",
+  "brand": "Woolworths",
+  "packageSize": "750g",
+  "cupString": "$16.00 / 1KG",
+  "price": 12,
+  "wasPrice": 12,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "woolworths-12-pack-honey-soy-chicken-kebabs",
+  "barcode": "19339687387349",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Woolworths 12 Pack Honey Soy Chicken Kebabs",
+  "smallDescription": "Woolworths 12 Pack Honey Soy Chicken Kebabs",
+  "category": {
+   "Department": "biscuits & snacks",
+   "Aisle": "plain & sweet biscuits",
+   "VisualShoppingAisleId": 5,
+   "DisplayOrder": 6,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_D5A2236\",\"Description\":\"Poultry, Meat & Seafood\"},{\"Id\":\"1_8AD6702\",\"Description\":\"Dinner\"}]",
+  "subCategories": "[\"Kebabs\",\"Sausages & Kebabs\",\"Kebabs & Marinated\",\"Burgers\",\"Chicken\"]",
+  "dietary": "High Protein,Low Sugar,Source of Protein",
+  "allergy": "Dairy Free,Egg Free,Fish Free,Lactose Free,No Artificial Colours or Flavours,No Artificial Preservatives",
+  "healthStar": "4",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/907241.jpg",
+    "file": "907241.jpg",
+    "bytes": 172773
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/907241_2.jpg",
+    "file": "907241_2.jpg",
+    "bytes": 126469
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "397.0kJ",
+    "per100": "635.0kJ",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "10.6g",
+    "per100": "16.9g",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "4.1g",
+    "per100": "6.5g",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "1.2g",
+    "per100": "1.9g",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "4.0g",
+    "per100": "6.3g",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "2.4g",
+    "per100": "3.7g",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "242.0mg",
+    "per100": "387.0mg",
+    "servingSize": "62.5 G",
+    "servingsPerPack": "12.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/907241/woolworths-12-pack-honey-soy-chicken-kebabs"
+ },
+ {
+  "stockcode": "157054",
+  "name": "Woolworths 4 Pack Salmon Portions Skin On",
+  "displayName": "Woolworths 4 Pack Salmon Portions Skin On 460g",
+  "brand": "Woolworths",
+  "packageSize": "460g",
+  "cupString": "$47.83 / 1KG",
+  "price": 22,
+  "wasPrice": 22,
+  "isOnSpecial": false,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "woolworths-4-pack-salmon-portions-skin-on",
+  "barcode": "19339687256546",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Woolworths 4 Pack Salmon Portions Skin On",
+  "smallDescription": "Woolworths 4 Pack Salmon Portions Skin On",
+  "category": {
+   "Department": "chilled",
+   "Aisle": "chilled pizza & bread",
+   "VisualShoppingAisleId": 2,
+   "DisplayOrder": 15,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_D5A2236\",\"Description\":\"Poultry, Meat & Seafood\"}]",
+  "subCategories": "[\"Salmon & Other Fish\"]",
+  "dietary": "High Protein,Low Salt,Low Sugar,Source of Protein",
+  "allergy": "",
+  "healthStar": "4",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/157054.jpg",
+    "file": "157054.jpg",
+    "bytes": 146698
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/157054_2.jpg",
+    "file": "157054_2.jpg",
+    "bytes": 176396
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "1110.0kJ",
+    "per100": "966.0kJ",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "23.6g",
+    "per100": "20.5g",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "19.2g",
+    "per100": "16.7g",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "4.4g",
+    "per100": "3.8g",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "1.2g",
+    "per100": "1.0g",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "1.2g",
+    "per100": "1.0g",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "37.0mg",
+    "per100": "32.0mg",
+    "servingSize": "115.0 G",
+    "servingsPerPack": "4.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/157054/woolworths-4-pack-salmon-portions-skin-on"
+ },
+ {
+  "stockcode": "771258",
+  "name": "Rokeby Protein Smoothie Dutch Chocolate",
+  "displayName": "Rokeby Protein Smoothie Dutch Chocolate 425mL",
+  "brand": "Rokeby",
+  "packageSize": "425mL",
+  "cupString": "$8.71 / 1L",
+  "price": 3.7,
+  "wasPrice": 5,
+  "isOnSpecial": true,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "rokeby-protein-smoothie-dutch-chocolate",
+  "barcode": "9336243002084",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Rokeby Protein Smoothie Dutch Chocolate",
+  "smallDescription": "Rokeby Protein Smoothie Dutch Chocolate",
+  "category": {
+   "Department": "household cleaning",
+   "Aisle": "carpet & floor cleaner",
+   "VisualShoppingAisleId": 8,
+   "DisplayOrder": 12,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_8AD6702\",\"Description\":\"Dinner\"},{\"Id\":\"1_9E92C35\",\"Description\":\"Lunch Box\"},{\"Id\":\"1_6E4F4E4\",\"Description\":\"Dairy, Eggs & Fridge\"}]",
+  "subCategories": "[\"Flavoured Milk & Drinks\",\"Flavoured Milk\"]",
+  "dietary": "Gluten Free,High Protein,Low Fat,Low Salt,Source of Protein,Vegetarian",
+  "allergy": "Egg Free,Fish Free,Gluten Free,Soy Free,Wheat Free",
+  "healthStar": "",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/771258.jpg",
+    "file": "771258.jpg",
+    "bytes": 60535
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/771258_2.jpg",
+    "file": "771258_2.jpg",
+    "bytes": 76649
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/771258_3.jpg",
+    "file": "771258_3.jpg",
+    "bytes": 63844
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/771258_4.jpg",
+    "file": "771258_4.jpg",
+    "bytes": 58728
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "1220.0kJ",
+    "per100": "288.0kJ",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "30.2g",
+    "per100": "7.1g",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "6.4g",
+    "per100": "1.5g",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "4.7g",
+    "per100": "1.1g",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "28.0g",
+    "per100": "6.6g",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "25.1g",
+    "per100": "5.9g",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "-",
+    "per100": "-",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "140.0mg",
+    "per100": "33.0mg",
+    "servingSize": "425.0 ML",
+    "servingsPerPack": "1.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/771258/rokeby-protein-smoothie-dutch-chocolate"
+ },
+ {
+  "stockcode": "331963",
+  "name": "Jalna Pot Set Greek Style Natural Yoghurt",
+  "displayName": "Jalna Pot Set Greek Style Natural Yoghurt 1kg",
+  "brand": "Jalna",
+  "packageSize": "1kg",
+  "cupString": "$0.72 / 100G",
+  "price": 7.2,
+  "wasPrice": 9,
+  "isOnSpecial": true,
+  "isHalfPrice": false,
+  "unit": "Each",
+  "urlFriendlyName": "jalna-pot-set-greek-style-natural-yoghurt",
+  "barcode": "19310354980513",
+  "isInStock": true,
+  "rating": {
+   "ReviewCount": 0,
+   "RatingCount": 0,
+   "RatingSum": 0,
+   "OneStarCount": 0,
+   "TwoStarCount": 0,
+   "ThreeStarCount": 0,
+   "FourStarCount": 0,
+   "FiveStarCount": 0,
+   "Average": 0,
+   "OneStarPercentage": 0,
+   "TwoStarPercentage": 0,
+   "ThreeStarPercentage": 0,
+   "FourStarPercentage": 0,
+   "FiveStarPercentage": 0
+  },
+  "description": "Jalna Pot Set Greek Style Natural Yoghurt",
+  "smallDescription": "Jalna Pot Set Greek Style Natural Yoghurt",
+  "category": {
+   "Department": "confectionery",
+   "Aisle": "gum & mints",
+   "VisualShoppingAisleId": 5,
+   "DisplayOrder": 5,
+   "OverrideName": null,
+   "Instance": "Alpha"
+  },
+  "department": "[{\"Id\":\"1_6E4F4E4\",\"Description\":\"Dairy, Eggs & Fridge\"}]",
+  "subCategories": "[\"Greek Yoghurt & Natural Yoghurt\"]",
+  "dietary": "Gluten Free,Low Salt,Low Sugar,Vegetarian",
+  "allergy": "Egg Free,Fish Free,Gluten Free,Soy Free,Wheat Free",
+  "healthStar": "",
+  "countryOfOrigin": "",
+  "images": [
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/331963.jpg",
+    "file": "331963.jpg",
+    "bytes": 78975
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/331963_3.jpg",
+    "file": "331963_3.jpg",
+    "bytes": 108170
+   },
+   {
+    "remote": "https://cdn0.woolworths.media/content/wowproductimages/large/331963_4.jpg",
+    "file": "331963_4.jpg",
+    "bytes": 80889
+   }
+  ],
+  "nutrition": [
+   {
+    "name": "Energy",
+    "perServing": "480.0kJ",
+    "per100": "480.0kJ",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Protein",
+    "perServing": "3.3g",
+    "per100": "3.3g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Fat, Total",
+    "perServing": "9.5g",
+    "per100": "9.5g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "– Saturated",
+    "perServing": "6.6g",
+    "per100": "6.6g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Carbohydrate",
+    "perServing": "3.8g",
+    "per100": "3.8g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "– Sugars",
+    "perServing": "3.0g",
+    "per100": "3.0g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Dietary Fibre",
+    "perServing": "0.0g",
+    "per100": "0.0g",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   },
+   {
+    "name": "Sodium",
+    "perServing": "32.0mg",
+    "per100": "32.0mg",
+    "servingSize": "100.0 G",
+    "servingsPerPack": "10.0"
+   }
+  ],
+  "sourceUrl": "https://www.woolworths.com.au/shop/productdetails/331963/jalna-pot-set-greek-style-natural-yoghurt"
+ }
+]

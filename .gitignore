@@ -2,6 +2,8 @@ node_modules/
 dist/
 .tmp/
 scrape/raw/pages.jsonl
+scrape/raw/woolies-img/
+scrape/shots/
 public/data/
 .wrangler/
 *.log
