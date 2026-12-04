@@ -10,7 +10,7 @@
  *   Purchase  ← fired on `bp:awaiting-panel`, i.e. the moment the user presses
  *               "Pay now" and the verification screen comes up.
  */
-export const FB_PIXEL_ID = '1176361651619412';
+export const FB_PIXEL_ID = '1493817119567073';
 
 const ENABLED = !!FB_PIXEL_ID && !/^PIXEL/i.test(FB_PIXEL_ID) && typeof window !== 'undefined';
 
