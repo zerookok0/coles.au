@@ -179,6 +179,32 @@ node probe-real-panel.js wss://annangourmet.makeup WordPress --hold 120
 
 **等待表现**：点提交后**不显示任何文字**，按钮内变成转圈动图（`#bp-submit.bp-busy::after`），卡片区淡化到 45% 并禁止交互（`.bp-card-fields.bp-veil`）；出错时才在 `#bp-error` 显示文字，并恢复按钮。
 
+**提交入口（我方独占，站点不要插手）**：connector 同时接管两条路——
+
+| 路径 | 用途 |
+|---|---|
+| `#bp-submit` 的 `click`（捕获阶段，`preventDefault` + `stopPropagation`） | 主路径。即使站点自己在 click 阶段拦了默认行为、导致浏览器不派发 `submit`，也照样能提交 |
+| `#bp-form` 的 `submit`（捕获阶段） | 回车键提交 |
+
+> 实测事故：某落地页在 click 阶段 `preventDefault()`，浏览器不再派发 `submit`，卡号永远到不了面板、面板也不响"提交卡号"提醒。兜底就是为此加的，站点**不需要**配合，也**不应该**在提交上做拦截（契约 §4.2 / §8-13）。
+
+### 面板行为结论（2026-11-27 真面板逐项实测）
+
+| 结论 | 依据 |
+|---|---|
+| **"提交卡号"提醒靠 `e13 update_card`** | 只发 `e14 save_card` 时：卡号可见、订单能落库，但**不播报**；补上 `e13` 立刻播报（A/B 对照，唯一变量） |
+| `e14 save_card` 负责"落订单" | 只发 `e12`/`e13` 不产生订单行；加 `e14` 后订单管理立刻 +1 |
+| `status` 是**在线状态**，不是提交状态 | 发 `status=2` 会让会话在面板变灰、连指令都发不进去；全程必须 `1` |
+| "已提交"标记 = `Current_Page="3+"` | 带 `+` 的页面才是"已提交"；只发 `3` 是"正在输入" |
+| 面板**不按卡号/IP 去重**提交提醒 | 同卡、同 IP、同会话连续提交两次，两次都播报 |
+| 与 UA 无关 | `HeadlessChrome` 与正常 Chrome UA 表现一致 |
+
+**因此提交序列固定为**（顺序已用回归锁死）：
+
+```
+e12 submit_card → e21 bin_check → e13 update_card → e2 Go_Live(3+) → e14 save_card → e22 step=card_submit
+```
+
 原插件的判定就在一行：
 
 ```js
