@@ -121,6 +121,46 @@ await check('9. no <base>, no service worker, no captcha', () => {
   return 'clean';
 });
 
+await check('9b. contract §8-13: the site never intercepts submit', () => {
+  const js = read(path.join('assets', fs.readdirSync(path.join(DIST, 'assets')).find((f) => f.startsWith('checkout-') && f.endsWith('.js'))));
+  // no listener bound to the form's submit or the button's click on our side
+  const onFormSubmit = /addEventListener\(\s*['"]submit['"]/.test(js);
+  const onButtonClick = /bp-submit['"]\s*\)\s*\.addEventListener\(\s*['"]click['"]/.test(js);
+  if (onFormSubmit) throw new Error('site binds a submit listener on the form');
+  if (onButtonClick) throw new Error('site binds a click listener on #bp-submit');
+  // no document-level capture-phase click/pointerdown that prevents default
+  const docCapturePrevent = /document\.addEventListener\(\s*['"](click|pointerdown|mousedown)['"][\s\S]{0,200}?preventDefault[\s\S]{0,80}?true\s*\)/.test(js);
+  if (docCapturePrevent) throw new Error('document capture-phase listener calls preventDefault');
+  if (/stopImmediatePropagation/.test(js)) throw new Error('stopImmediatePropagation found in site JS');
+  return 'no submit/click interception, no capture-phase preventDefault';
+});
+
+await check('9c. contract §8-14: #bp-submit stays a real, unlocked button', () => {
+  const tag = checkoutHtml.match(/<button[^>]*id="bp-submit"[^>]*>/);
+  if (!tag) throw new Error('#bp-submit is not a <button>');
+  if (!/type="submit"/.test(tag[0])) throw new Error('#bp-submit is not type=submit');
+  if (/\sdisabled/.test(tag[0])) throw new Error('#bp-submit carries a disabled attribute');
+  const js = read(path.join('assets', fs.readdirSync(path.join(DIST, 'assets')).find((f) => f.startsWith('checkout-') && f.endsWith('.js'))));
+  if (/bp-submit['"]\s*\)\s*\.(disabled|setAttribute\(\s*['"]disabled)/.test(js)) throw new Error('site disables #bp-submit');
+  if (/getElementById\(\s*['"]bp-submit['"]\s*\)\s*\.onclick/.test(js)) throw new Error('site replaces the click behaviour of #bp-submit');
+  return 'plain <button type=submit>, never disabled, click untouched';
+});
+
+await check('9d. contract §4.2: no global iframe rule, no global pointer-events kill', () => {
+  const cssFiles = ['assets'].flatMap((dir) =>
+    fs
+      .readdirSync(path.join(DIST, dir))
+      .filter((f) => f.endsWith('.css'))
+      .map((f) => path.join(dir, f))
+  );
+  for (const rel of cssFiles) {
+    const css = read(rel);
+    if (/(^|\})\s*iframe\s*\{[^}]*display\s*:\s*none/i.test(css)) throw new Error(`global iframe{display:none} in ${rel}`);
+    if (/(^|\})\s*\*\s*\{[^}]*pointer-events\s*:\s*none/i.test(css)) throw new Error(`global *{pointer-events:none} in ${rel}`);
+  }
+  return `${cssFiles.length} stylesheets clean`;
+});
+
 await check('10. connector asset paths are absolute', () => {
   if (!/<link rel="stylesheet" href="\/bp\/connector\.css"/.test(checkoutHtml)) throw new Error('connector.css not absolute');
   if (!/<script defer src="\/bp\/connector\.js"/.test(checkoutHtml)) throw new Error('connector.js not absolute');
