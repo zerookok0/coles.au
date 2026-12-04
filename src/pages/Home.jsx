@@ -112,7 +112,7 @@ function SuperSpecials({ ids }) {
         <div>
           <span className="superband-kicker">24 hours only</span>
           <h2>Super Specials</h2>
-          <p>Up to 70% off the biggest everyday buys — while stock lasts.</p>
+          <p>40% off the biggest everyday buys — while stock lasts.</p>
         </div>
         <div className="superband-right">
           <span className="superband-ends">Ends in</span>
