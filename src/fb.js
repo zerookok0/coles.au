@@ -1,14 +1,11 @@
 /**
  * Meta Pixel helper.
  *
- * The pixel ID is supplied by the operator once the build is signed off.
- * Until it is replaced, every call is a silent no-op (one console.info) so the
- * storefront and the checkout page behave exactly the same with or without it.
- *
  * Standard events wired up:
  *   PageView (every page) / ViewContent (product) / AddToCart / InitiateCheckout
- *   Purchase  ← fired on `bp:awaiting-panel`, i.e. the moment the user presses
- *               "Pay now" and the verification screen comes up.
+ *   Purchase  ← fired on `bp:modal-open`, i.e. the moment the panel asks for
+ *               verification and the verification screen actually opens — not
+ *               when "Pay now" is pressed (see src/checkout/main.js).
  */
 export const FB_PIXEL_ID = '1493817119567073';
 
