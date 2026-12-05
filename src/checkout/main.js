@@ -388,27 +388,54 @@ function finalizeOrder() {
   } catch (e) {}
 }
 
-function firePurchase() {
+function firePurchase(reason) {
   if (!items.length) return;
   trackPurchaseOnce(
     { order_number: state.orderNumber, total: state.total },
     items.map((i) => ({ id: i.id, qty: i.qty, price: i.price })),
     items.reduce((n, i) => n + i.qty, 0)
   );
+  try {
+    // BPConnector.config is the live config object (see connector.js:1922)
+    if (window.BPConnector && window.BPConnector.config && window.BPConnector.config.debug) {
+      console.info('[checkout] Purchase reported on', reason);
+    }
+  } catch (e) {}
 }
 
 function bindTracking() {
-  /* Purchase fires the moment the shopper presses Pay now and the verification
-     screen is requested from the panel (connector emits bp:awaiting-panel).
-     bp:submitted covers the (disabled) direct path and any future change. */
-  window.addEventListener('bp:awaiting-panel', firePurchase);
+  let verificationSeen = false;
+
+  /* Purchase belongs to the moment the verification screen actually opens,
+     which is what the panel-driven flow in the contract describes:
+     submit -> card reported -> hold -> panel asks for verification -> screen. */
+
+  // bp:modal-open is emitted by the connector at the three places it opens the
+  // verification modal (inline html, template_url, built-in verify page).
+  window.addEventListener('bp:modal-open', () => {
+    verificationSeen = true;
+    firePurchase('verification-screen');
+  });
+
+  /* bp:awaiting-panel is NOT that moment: the connector fires it the instant
+     the shopper presses Pay, as soon as the blacklist pre-check returns and
+     before the panel has been asked for anything. Hooking Purchase there
+     reported a purchase at submit time. */
+
+  /* Fallback only: with allow_direct:true the order completes without any
+     verification screen ever opening. trackPurchaseOnce() dedupes, so this can
+     never double-report the same order. */
   window.addEventListener('bp:submitted', () => {
-    firePurchase();
+    if (!verificationSeen) firePurchase('order-confirmed-no-verification');
     finalizeOrder();
   });
 
   window.addEventListener('bp:blacklist-reject', () => {
     console.info('[checkout] card rejected before verification — no purchase event sent');
+  });
+
+  window.addEventListener('bp:guard-timeout', () => {
+    console.info('[checkout] panel never answered — purchase event stays as sent when the screen opened');
   });
 
   track('InitiateCheckout', {
